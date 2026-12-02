@@ -1,1 +1,1 @@
-from .PruneG import prune
+from .PruneG import Prune, PruneGraphList
