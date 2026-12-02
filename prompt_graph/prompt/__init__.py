@@ -1,4 +1,6 @@
 from .GPF import GPF, GPF_plus
+from .Robust_GPF import Robust_GPF
+from .Robust_GPFPlus import Robust_GPFPlus
 from .GPPTPrompt import GPPTPrompt
 from .AllInOnePrompt import HeavyPrompt, FrontAndHead, LightPrompt, SparsePrompt, SmoothPrompt, AllinonePrompt
 from .GPrompt import Gprompt
